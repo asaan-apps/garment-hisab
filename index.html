@@ -2,12 +2,13 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#142d4e">
+<meta name="description" content="Garment Hisab: karigaron ke liye pieces, payment, advance aur kharcha ka aasaan hisab.">
 <title>Garment Hisab</title>
 <link rel="manifest" href="manifest.json"><meta name="theme-color" content="#0d47c9"><link rel="icon" href="icon-192.png">
 <style>
-:root{--navy:#142d4e;--blue:#1e4c7a;--gold:#e8b85b;--bg:#f3f6fa;--card:#fff;--ink:#172536;--muted:#718096;--line:#e5ebf2;--green:#13845b;--red:#c43d4d}
+:root{--navy:#142d4e;--blue:#1e4c7a;--gold:#e8b85b;--bg:#f3f6fa;--card:#fff;--ink:#172536;--muted:#4f5d75;--line:#e5ebf2;--green:#13845b;--red:#c43d4d}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
 header{background:linear-gradient(135deg,var(--navy),var(--blue));color:#fff;padding:20px 16px 18px;border-radius:0 0 24px 24px}
 .brand{display:flex;align-items:center;gap:12px}.brand img{width:62px;height:62px;border-radius:50%;object-fit:cover;border:2px solid #fff;box-shadow:0 3px 12px #0003}.brand h1{font-size:19px;margin:0;font-weight:800;letter-spacing:.3px}.brand p{margin:3px 0 0;color:#d8e5f3;font-size:11px;letter-spacing:.7px}
@@ -351,5 +352,7 @@ body.dark .stats .tile :is(small,strong){color:#eef3ff!important}body.dark .stat
 <script>(()=>{let t='light';try{t=localStorage.getItem('gh_theme')==='dark'?'dark':'light'}catch(e){}const s=document.getElementById('theme');
 function set(v){document.body.classList.toggle('dark',v==='dark');let m=document.querySelector('meta[name="theme-color"]');if(m)m.content=v==='dark'?'#0b1220':'#0d47c9';}
 s.value=t;set(t);s.onchange=()=>{set(s.value);try{localStorage.setItem('gh_theme',s.value)}catch(e){}};})();</script>
+<style>nav button{color:#46567a}body.dark nav button{color:#c3d0ee}nav button.active{color:#fff}</style>
+<script>[["lang","Zuban"],["theme","Theme"],["period","Kitne din"],["cleanMonth","Mahina"]].forEach(([i,l])=>document.getElementById(i)?.setAttribute("aria-label",l));</script>
 </body>
 </html>

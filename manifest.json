@@ -32,5 +32,33 @@
    "type": "image/png",
    "purpose": "maskable"
   }
+ ],
+ "id": "/garment-hisab/",
+ "lang": "en",
+ "categories": [
+  "business",
+  "productivity",
+  "finance"
+ ],
+ "description": "Garment karigaron ke liye pieces, payment, advance aur kharcha ka aasaan hisab. Offline bhi chalta hai.",
+ "screenshots": [
+  {
+   "src": "screen-1.png",
+   "sizes": "1080x1920",
+   "type": "image/png",
+   "form_factor": "narrow"
+  },
+  {
+   "src": "screen-2.png",
+   "sizes": "1080x1920",
+   "type": "image/png",
+   "form_factor": "narrow"
+  },
+  {
+   "src": "screen-3.png",
+   "sizes": "1080x1920",
+   "type": "image/png",
+   "form_factor": "narrow"
+  }
  ]
 }
