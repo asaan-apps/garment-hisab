@@ -401,5 +401,11 @@ const show_=()=>b.innerHTML=`<svg viewBox="0 0 24 24" fill="none" stroke="curren
 b.onclick=()=>{s.value=s.value==='dark'?'light':'dark';s.dispatchEvent(new Event('change'));show_();};s.after(b);show_();})();</script>
 <style>#restoreFile{display:none!important}</style>
 <script>document.getElementById("restoreFile").onchange=()=>restoreBackup();</script>
+<script>(()=>{const $=s=>document.querySelector(s);let skip=false,timer;
+const top_=()=>$('#askBox:not(.hidden)')?()=>askNo.click():$('.cam')?()=>$('.cam button:last-child').click():$('.crop')?()=>$('.crop button:last-child').click():$('.pick')?()=>$('.pick').remove():$('#viewer:not(.hidden)')?()=>viewer.classList.add('hidden'):$('#modal:not(.hidden)')?()=>closeModal():null;
+const away=()=>!!top_()||dashboard.getClientRects().length===0;
+function sync(){if(skip)return;const pushed=history.state&&history.state.gh;if(away()){if(!pushed)history.pushState({gh:1},'')}else if(pushed){skip=true;history.back();}}
+addEventListener('popstate',()=>{if(skip){skip=false;sync();return;}const close=top_();if(close)close();else if(away()){show('dashboard');scrollTo(0,0);}setTimeout(sync,0);});
+new MutationObserver(()=>{clearTimeout(timer);timer=setTimeout(sync,30)}).observe(document.body,{subtree:true,childList:true,attributes:true,attributeFilter:['class','style']});})();</script>
 </body>
 </html>
